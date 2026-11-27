@@ -38,7 +38,7 @@ window.PORTEES = {
  "B036": "portes/B036-fiche.jpg",
  "B037": "portes/B037-porte-1.jpg",
  "B038": "portes/B038-porte-1.jpg",
- "B039": "portes/B039-porte-1.jpg",
+ "B039": "portes/B039-fiche.jpg",
  "B040": "portes/B040-porte-1.jpg",
  "B041": "portes/B041-porte-1.jpg",
  "B042": "portes/B042-porte-2.jpg",
