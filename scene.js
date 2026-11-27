@@ -54,6 +54,7 @@
 
   // ---- Mise en place : la fleur en bas, les bonnets flottent en désordre au-dessus
   function mesurer() {
+    if (!scene.clientWidth) return; // scène pas encore visible (onglet caché) : on mesurera au prochain redimensionnement
     var etroit = scene.clientWidth < 640;
     // La scène tient dans l'écran, pour voir la fleur en entier sans descendre.
     // Calculée une fois par largeur : sur téléphone la barre d'adresse change la hauteur en défilant.
@@ -98,6 +99,7 @@
         if (ecart > ecartMax) { ecartMax = ecart; mieux = { x: x, y: y }; }
         if (ecart >= 1.22) break;
       }
+      if (!mieux) mieux = { x: marge + alea() * Math.max(0, utile - bw), y: alea() * Math.max(0, fleur.y - bh) };
       places.push(mieux);
       it.maison.x = mieux.x;
       it.maison.y = mieux.y;
@@ -283,5 +285,7 @@
     clearTimeout(attente);
     attente = setTimeout(mesurer, 120);
   });
+  // La scène devient visible plus tard (onglet en arrière-plan) : on mesure dès qu'elle prend de la largeur
+  if (window.ResizeObserver) new ResizeObserver(function () { if (scene.clientWidth !== largeur) { clearTimeout(attente); attente = setTimeout(mesurer, 120); } }).observe(scene);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(mesurer);
 });
