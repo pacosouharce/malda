@@ -525,6 +525,9 @@ html.avis-ouvert { overflow: hidden; }
 /* Très petit téléphone : le choix de langue passe sous le menu pour ne pas toucher le logo */
 @media (max-width: 350px) {
   .langues { grid-row: 3; justify-self: center; }
+  .lien-boutique { grid-row: 4; } /* sous les langues, pour ne jamais se superposer */
+  .nav { flex-wrap: wrap; row-gap: 4px; column-gap: 14px; }
+  .nav a { white-space: nowrap; }
   .intro:has(+ .catalogue) h1 { font-size: 1rem; }
 }
 
