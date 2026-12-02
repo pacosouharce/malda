@@ -2,15 +2,11 @@
 // Les bonnets en vente sont dans la scène (scene.js).
 (function () {
   var R = window.REGLAGES || {};
-  // Espace insécable avant € pour que le prix ne se coupe jamais en deux lignes
-  R.prix = (R.prix || "19,90 €").replace(/\s+€/, " €");
   var bonnets = window.BONNETS || [];
   var T = window.T;
-  // Dans site/en/, de/ et es/, les photos sont un dossier plus haut ; le format du prix dépend de la langue
-  R.prix = T.prix(R.prix);
+  // Dans site/en/, de/ et es/, les photos sont un dossier plus haut
   bonnets.forEach(function (b) {
     b.photo = window.RACINE + b.photo;
-    b.prix = T.prix(b.prix);
   });
   document.documentElement.classList.add("js");
 
@@ -25,7 +21,6 @@
     return e;
   }
 
-  document.querySelectorAll("[data-prix]").forEach(function (n) { n.textContent = R.prix; });
 
   (window.MALDA_PRET || Promise.resolve()).then(function () {
   var enVente = bonnets.filter(function (b) { return !b.vendu; }).length;

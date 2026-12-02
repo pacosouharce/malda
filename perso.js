@@ -5,7 +5,6 @@
   var page = document.querySelector("[data-perso]");
   if (!page) return;
   var T = window.T, R = window.REGLAGES || {}, RACINE = window.RACINE;
-  var prix = T.prix((R.prix_perso || "25 €").replace(/\s+€/, " €"));
 
   var TISSUS = [
     ["leopard", "Léopard"], ["bonbon", "Bonbon"], ["turquoise", "Turquoise"], ["zebre", "Zèbre"], ["citron", "Citron"], ["myosotis", "Myosotis"],
@@ -93,7 +92,6 @@
     if (!ok) return;
     var nom = nomDuBonnet();
     page.querySelector("[data-nom]").textContent = nom;
-    page.querySelector("[data-prix-perso]").textContent = prix;
     etat.textContent = "";
   }
 

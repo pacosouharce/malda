@@ -20,14 +20,13 @@
   scene.appendChild(fleur.el);
 
   // Le bonnet blanc à personnaliser flotte avec les autres
-  var prixPerso = window.T.prix((R.prix_perso || "25 €").replace(/\s+€/, "\u00a0€"));
   var liste = [{ perso: true, page: "personnaliser.html", photo: window.RACINE + "perso/blanc.webp" }].concat(enVente);
   var items = liste.map(function (b, i) {
     var a = document.createElement("a");
     a.className = "s-bonnet";
     a.href = b.page;
     a.draggable = false;
-    a.setAttribute("aria-label", b.perso ? window.T.perso_aria.replace("{prix}", prixPerso) : window.T.ouvrir.replace("{nom}", b.nom).replace("{prix}", b.prix || R.prix));
+    a.setAttribute("aria-label", b.perso ? window.T.perso_aria : window.T.ouvrir.replace("{nom}", b.nom));
     a.style.setProperty("--retard", (i * -0.9) + "s");
     var img = document.createElement("img");
     img.src = b.photo;

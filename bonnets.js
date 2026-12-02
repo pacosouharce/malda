@@ -9,7 +9,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B023-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B023.html"
  },
@@ -22,7 +21,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B024-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B024.html"
  },
@@ -35,7 +33,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B025-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B025.html"
  },
@@ -48,7 +45,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B026-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B026.html"
  },
@@ -61,7 +57,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B027-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B027.html"
  },
@@ -74,7 +69,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B028-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B028.html"
  },
@@ -87,7 +81,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B029-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B029.html"
  },
@@ -100,7 +93,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B030-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B030.html"
  },
@@ -113,7 +105,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B031-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B031.html"
  },
@@ -126,7 +117,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B032-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B032.html"
  },
@@ -139,7 +129,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B033-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B033.html"
  },
@@ -152,7 +141,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B034-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B034.html"
  },
@@ -165,7 +153,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B035-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B035.html"
  },
@@ -178,7 +165,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B036-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B036.html"
  },
@@ -191,7 +177,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B037-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B037.html"
  },
@@ -204,7 +189,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B038-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B038.html"
  },
@@ -217,7 +201,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B039-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B039.html"
  },
@@ -230,7 +213,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B040-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B040.html"
  },
@@ -243,7 +225,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B041-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B041.html"
  },
@@ -256,7 +237,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B042-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B042.html"
  },
@@ -269,7 +249,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B043-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B043.html"
  },
@@ -282,7 +261,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B044-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B044.html"
  },
@@ -295,7 +273,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B045-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B045.html"
  },
@@ -308,7 +285,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B046-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B046.html"
  },
@@ -321,7 +297,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B047-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B047.html"
  },
@@ -334,7 +309,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B048-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B048.html"
  },
@@ -347,7 +321,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B049-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B049.html"
  },
@@ -360,7 +333,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B050-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B050.html"
  },
@@ -373,7 +345,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B051-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B051.html"
  },
@@ -386,7 +357,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B052-1.webp",
   "lien": "https://www.vinted.fr/member/44851091?tab=closet",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B052.html"
  },
@@ -399,7 +369,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B013-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B013.html"
  },
@@ -412,7 +381,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B014-1.webp",
   "lien": "https://www.vinted.fr/items/10723923949",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B014.html"
  },
@@ -425,7 +393,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B015-1.webp",
   "lien": "https://www.vinted.fr/items/10723389402",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B015.html"
  },
@@ -438,7 +405,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B016-1.webp",
   "lien": "https://www.vinted.fr/items/10723067489",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B016.html"
  },
@@ -451,7 +417,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B017-1.webp",
   "lien": "https://www.vinted.fr/items/10723852562",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B017.html"
  },
@@ -464,7 +429,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B018-1.webp",
   "lien": "https://www.vinted.fr/items/10723717795",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B018.html"
  },
@@ -477,7 +441,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B019-1.webp",
   "lien": "https://www.vinted.fr/items/10721084885",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B019.html"
  },
@@ -490,7 +453,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B020-1.webp",
   "lien": "https://www.vinted.fr/items/10722504241",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B020.html"
  },
@@ -503,7 +465,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B021-1.webp",
   "lien": "https://www.vinted.fr/items/10722459666",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B021.html"
  },
@@ -516,7 +477,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B022-1.webp",
   "lien": "https://www.vinted.fr/items/10721193005",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B022.html"
  },
@@ -529,7 +489,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B006-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B006.html"
  },
@@ -542,7 +501,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B007-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B007.html"
  },
@@ -555,7 +513,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B008-1.webp",
   "lien": "https://www.vinted.fr/items/10723675457",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B008.html"
  },
@@ -568,7 +525,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B009-1.webp",
   "lien": "https://www.vinted.fr/items/10723789650",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B009.html"
  },
@@ -581,7 +537,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B010-1.webp",
   "lien": "https://www.vinted.fr/items/10723468244",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B010.html"
  },
@@ -594,7 +549,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B011-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B011.html"
  },
@@ -607,7 +561,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B012-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B012.html"
  },
@@ -620,7 +573,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B001-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B001.html"
  },
@@ -633,7 +585,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B002-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B002.html"
  },
@@ -646,7 +597,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B003-1.webp",
   "lien": "https://www.vinted.fr/items/10723237231",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B003.html"
  },
@@ -659,7 +609,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B004-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B004.html"
  },
@@ -672,7 +621,6 @@ window.BONNETS = [
   "taille": "",
   "photo": "photos/B005-1.webp",
   "lien": "",
-  "prix": "19,90 €",
   "vendu": false,
   "page": "produit-B005.html"
  }
