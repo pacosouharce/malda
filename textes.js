@@ -47,7 +47,7 @@
   "perso_bande": "PERSONNALISABLE",
   "perso_aria": "Bonnet personnalisable. Composer le tien",
   "perso_choisis": "Choisis le dessus et la bande pour découvrir ton bonnet.",
-  "perso_copie": "Message copié ! Colle-le dans un message à MALDA sur Vinted.",
+  "perso_copie": "Message copié ! Colle-le dans un mail à MALDA.",
   "perso_erreur": "Copie impossible : sélectionne le message et copie-le à la main.",
   "perso_message": "Bonjour MALDA ! Je voudrais un bonnet personnalisable, « {nom} ». Dessus : {dessus}. Bande : {bande}. Merci !",
   "perso_sur": "{tissu} : mettre sur {zone}"
@@ -98,7 +98,7 @@
   "perso_bande": "CUSTOMISABLE",
   "perso_aria": "Customisable beanie. Create yours",
   "perso_choisis": "Pick the top and the band to reveal your beanie.",
-  "perso_copie": "Message copied! Paste it into a message to MALDA on Vinted.",
+  "perso_copie": "Message copied! Paste it into an email to MALDA.",
   "perso_erreur": "Couldn't copy: select the message and copy it by hand.",
   "perso_message": "Hello MALDA! I'd like a customisable beanie, “{nom}”. Top: {dessus}. Band: {bande}. Thank you!",
   "perso_sur": "{tissu}: put on {zone}"
@@ -149,7 +149,7 @@
   "perso_bande": "PERSONALISIERBAR",
   "perso_aria": "Personalisierbare Mütze. Gestalte deine eigene",
   "perso_choisis": "Wähle oben und den Umschlag, um deine Mütze zu sehen.",
-  "perso_copie": "Nachricht kopiert! Füge sie in eine Nachricht an MALDA auf Vinted ein.",
+  "perso_copie": "Nachricht kopiert! Füge sie in eine E-Mail an MALDA ein.",
   "perso_erreur": "Kopieren nicht möglich: Markiere die Nachricht und kopiere sie von Hand.",
   "perso_message": "Hallo MALDA! Ich hätte gern eine personalisierbare Mütze, „{nom}“. Oben: {dessus}. Umschlag: {bande}. Danke!",
   "perso_sur": "{tissu}: auf {zone} legen"
@@ -200,7 +200,7 @@
   "perso_bande": "PERSONALIZABLE",
   "perso_aria": "Gorro personalizable. Crea el tuyo",
   "perso_choisis": "Elige la parte de arriba y la vuelta para descubrir tu gorro.",
-  "perso_copie": "¡Mensaje copiado! Pégalo en un mensaje a MALDA en Vinted.",
+  "perso_copie": "¡Mensaje copiado! Pégalo en un correo a MALDA.",
   "perso_erreur": "No se ha podido copiar: selecciona el mensaje y cópialo a mano.",
   "perso_message": "¡Hola MALDA! Me gustaría un gorro personalizable, «{nom}». Arriba: {dessus}. Vuelta: {bande}. ¡Gracias!",
   "perso_sur": "{tissu}: poner en {zone}"
