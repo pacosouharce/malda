@@ -136,10 +136,6 @@ a, .bouton { -webkit-tap-highlight-color: transparent; }
   font-size: 0.9375rem; font-weight: 400; line-height: 1.4;
   text-transform: uppercase; letter-spacing: 0.08em;
 }
-.bonnet-prix {
-  display: block; margin-top: 4px;
-  font-size: 0.9375rem; letter-spacing: 0.06em; font-variant-numeric: tabular-nums;
-}
 .bonnet-infos { margin: 2px 0 14px; color: var(--muted); font-size: 0.875rem; }
 .bouton {
   margin-top: auto;
@@ -252,7 +248,6 @@ a.bouton:active { transform: scale(0.97); }
   margin: 0; color: var(--ink);
   font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem); font-weight: 400; line-height: 1.25; letter-spacing: 0.02em;
 }
-.produit-prix { margin: 10px 0 0; color: var(--ink); font-size: 1.25rem; font-variant-numeric: tabular-nums; }
 .produit-desc { margin: 18px 0 0; }
 .produit-texte .bonnet-infos { margin-top: 10px; }
 .produit-texte .bouton { width: 100%; max-width: 320px; margin-top: 24px; }
@@ -502,7 +497,7 @@ html.avis-ouvert { overflow: hidden; }
   .lien-boutique { font-size: 0.8125rem; }
   .grille { grid-template-columns: repeat(2, 1fr); gap: 32px 12px; }
   .bonnet-photo { border-radius: 10px; }
-  .bonnet-nom, .bonnet-prix { font-size: 0.875rem; letter-spacing: 0.06em; }
+  .bonnet-nom { font-size: 0.875rem; letter-spacing: 0.06em; }
   .bouton { padding: 10px 8px; font-size: 0.8125rem; letter-spacing: 0.04em; }
   .avis-choix { grid-template-columns: repeat(2, 1fr); }
   .scene { height: 400px; }
