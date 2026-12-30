@@ -89,8 +89,11 @@
     if (!vote && dialog.isConnected && dialog.showModal) dialog.showModal();
   });
 
-  document.documentElement.classList.add("avis-ouvert");
-  if (dialog.showModal) dialog.showModal(); else dialog.setAttribute("open", "");
+  // On laisse d'abord les bonnets jaillir de la fleur (voir da/da.js)
+  (window.MALDA_OUVERTURE || Promise.resolve()).then(function () {
+    document.documentElement.classList.add("avis-ouvert");
+    if (dialog.showModal) dialog.showModal(); else dialog.setAttribute("open", "");
+  });
 
   function voter(b, bouton) {
     if (vote) return;
