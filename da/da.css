@@ -45,7 +45,10 @@ html[data-da=bleu] .chapo mark { color: var(--sur-trait); background-image: url(
 .catalogue:has(.scene) { padding-bottom: 46px; }
 html[data-da] .catalogue { position: relative; overflow-x: clip; overflow-y: visible; isolation: isolate; }
 .partis, .pied { position: relative; z-index: 1; }
-html[data-da] .catalogue::before { content: ""; position: absolute; z-index: -1; left: -90px; right: -90px; bottom: -70px; height: 690px; background: linear-gradient(transparent, transparent) center top / 2460px 620px repeat-x, linear-gradient(var(--neige), var(--neige)) bottom / 100% 72px no-repeat; }
+html[data-da] .catalogue::before { content: ""; position: absolute; z-index: -1; left: -90px; right: -90px; bottom: -70px; height: min(690px, calc(100% + 70px - var(--haut-mont, 0px))); background: linear-gradient(transparent, transparent) center top / auto calc(100% - 70px) repeat-x, linear-gradient(var(--neige), var(--neige)) bottom / 100% 72px no-repeat; }
+/* Les montagnes commencent toujours sous le texte, quelle que soit la largeur de l'écran */
+.intro:has(+ .catalogue) { position: relative; z-index: 2; }
+.catalogue:has(.vide:not([hidden])) { --haut-mont: 48px; }
 html[data-da=rose] .catalogue::before { background-image: url(mont-rose.png), linear-gradient(var(--neige), var(--neige)); }
 html[data-da=jaune] .catalogue::before { background-image: url(mont-jaune.png), linear-gradient(var(--neige), var(--neige)); }
 html[data-da=bleu] .catalogue::before { background-image: url(mont-bleu.png), linear-gradient(var(--neige), var(--neige)); }
