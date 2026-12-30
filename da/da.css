@@ -1,0 +1,140 @@
+/* DA MALDA : posé par-dessus style.css, sans toucher aux pages ni au jeu */
+@font-face { font-family: Boldonse; src: url(Boldonse-Regular.ttf); font-display: block; }
+/* Trois couleurs phares, en clair et en foncé : à chaque ouverture, l'une fait le fond et les deux autres l'habillent */
+html[data-da=rose]  { --fond: #F55CA3; --titre: #E0EBFA; --encre: #212B9E; --neige: #E0EBFA; --sur-neige: #212B9E; --titre-neige: #F55CA3; --bas: #212B9E; --sur-bas: #FFF07A; --decal: #212B9E; --sur-decal: #FFF07A; --carte: #E0EBFA; --carte-t: #212B9E; --carte2: #212B9E; --carte2-t: #F55CA3; --carte2-c: #E0EBFA; --clair: #E0EBFA; --survol: #FFD600; --sur-survol: #212B9E; --trait: #212B9E; --sur-trait: #FFF07A; --g1: #FFD600; --g2: #212B9E; }
+html[data-da=jaune] { --fond: #FFD600; --titre: #D91A7A; --encre: #1B2490; --neige: #FFDCEB; --sur-neige: #1B2490; --titre-neige: #D91A7A; --bas: #1B2490; --sur-bas: #FFF07A; --decal: #D91A7A; --sur-decal: #FFF07A; --carte: #FFDCEB; --carte-t: #1B2490; --carte2: #1B2490; --carte2-t: #FFD600; --carte2-c: #FFDCEB; --clair: #FFF9D6; --survol: #FF7DB8; --sur-survol: #1B2490; --trait: #1B2490; --sur-trait: #FFF07A; --g1: #FF2E93; --g2: #1B2490; }
+html[data-da=bleu]  { --fond: #2A3BE0; --titre: #FFD600; --encre: #FFE3EF; --neige: #CFE3FF; --sur-neige: #1B2490; --titre-neige: #D91A7A; --bas: #1B2490; --sur-bas: #FFD600; --decal: #FF7DB8; --sur-decal: #1B2490; --carte: #FFC4DF; --carte-t: #1B2490; --carte2: #FFD600; --carte2-t: #1B2490; --carte2-c: #1B2490; --clair: #E3EEFF; --survol: #FFD600; --sur-survol: #1B2490; --trait: #FF7DB8; --sur-trait: #1B2490; --g1: #FFD600; --g2: #FF7DB8; }
+/* Longs textes : encre foncée sur papier clair, plus reposant à lire */
+html[data-da=rose]:has(.article)  { --fond: #E0EBFA; --titre: #F55CA3; --carte: #F55CA3; }
+html[data-da=jaune]:has(.article) { --fond: #FFF9D6; --carte: #FFD600; }
+html[data-da=bleu]:has(.article)  { --fond: #E3EEFF; --titre: #2A3BE0; --encre: #1B2490; --sur-trait: #1B2490; }
+html[data-da] { --bg: var(--fond); --ink: var(--encre); --text: var(--encre); --muted: var(--encre); --soft: var(--carte); --foret: var(--bas); --foret-ink: var(--sur-bas); --accent: var(--encre); --accent-ink: var(--fond); --accent-hover: var(--survol); --radius: 0px; scrollbar-color: var(--encre) var(--fond); }
+
+/* Matière : grain du papier, sur la couleur du fond seulement (jamais sur les photos) ; encre usée (images fabriquées dans da.js) */
+body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--grain); }
+.mot { display: block; overflow: visible; fill: currentColor; -webkit-mask: var(--usure); mask: var(--usure); margin-left: 0; }
+.mot text { font: 100px Boldonse; }
+
+/* Logo dessiné, imprimé dans une des encres */
+.marque, .pied-marque { color: var(--titre); }
+.marque img, .pied-marque img { opacity: 0; }
+.marque::after, .pied-marque::after { content: ""; position: absolute; inset: 0; background: currentColor; -webkit-mask: url(../logo-noir.png) center / contain no-repeat; mask: url(../logo-noir.png) center / contain no-repeat; }
+.marque { position: relative; color: var(--encre); }
+.pied-marque { position: relative; color: var(--sur-bas); }
+
+/* Titres étirés d'une marge à l'autre */
+.intro { max-width: none !important; }
+.intro h1, .article h1, .produit-texte h1 { color: var(--titre); display: grid; gap: clamp(9px, 1.1vw, 16px); }
+.intro h1, .partis h2 { max-width: 1320px; margin-left: auto; margin-right: auto; }
+.intro:has(+ .catalogue) .chapo { margin-top: 18px; }
+.bloc h2, .suite h2, .carte-article h2, .partis h2, .prose h2 { display: grid; gap: 8px; }
+.bloc h2, .prose h2 { color: var(--titre); margin-bottom: 16px; }
+.prose h2 { margin-top: 48px; } .partis h2 { color: var(--titre-neige); margin-bottom: 34px; }
+.vide-titre { color: var(--titre); }
+
+.chapo mark { color: var(--fond); }
+html[data-da=rose] .chapo mark { color: var(--sur-trait); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath fill='%23212B9E' d='M7 7C52 3 88 8 134 5S221 2 268 6 348 3 394 5C397 11 391 15 396 21S392 31 397 35C344 38 301 33 252 37S158 34 112 37 41 34 4 37C7 30 2 26 6 20S2 12 7 7Z'/%3E%3C/svg%3E"); }
+html[data-da=jaune] .chapo mark { color: var(--sur-trait); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath fill='%231B2490' d='M7 7C52 3 88 8 134 5S221 2 268 6 348 3 394 5C397 11 391 15 396 21S392 31 397 35C344 38 301 33 252 37S158 34 112 37 41 34 4 37C7 30 2 26 6 20S2 12 7 7Z'/%3E%3C/svg%3E"); }
+html[data-da=bleu] .chapo mark { color: var(--sur-trait); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath fill='%23FF7DB8' d='M7 7C52 3 88 8 134 5S221 2 268 6 348 3 394 5C397 11 391 15 396 21S392 31 397 35C344 38 301 33 252 37S158 34 112 37 41 34 4 37C7 30 2 26 6 20S2 12 7 7Z'/%3E%3C/svg%3E"); }
+
+/* La scène : les bonnets avec leur silhouette décalée, comme les personnes des affiches */
+.s-bonnet img, .fleur { mix-blend-mode: normal; }
+.s-bonnet img { filter: drop-shadow(-6px -3px 0 var(--decal)); }
+.s-bonnet.prise img { filter: drop-shadow(-12px -7px 0 var(--decal)); }
+.s-bonnet:focus-visible, :focus-visible { outline-color: var(--titre); border-radius: 0; }
+.catalogue:has(.scene) { padding-bottom: 46px; }
+html[data-da] .catalogue { position: relative; overflow-x: clip; overflow-y: visible; isolation: isolate; }
+.partis, .pied { position: relative; z-index: 1; }
+html[data-da] .catalogue::before { content: ""; position: absolute; z-index: -1; left: -90px; right: -90px; bottom: -70px; height: 690px; background: linear-gradient(transparent, transparent) center top / 2460px 620px repeat-x, linear-gradient(var(--neige), var(--neige)) bottom / 100% 72px no-repeat; }
+html[data-da=rose] .catalogue::before { background-image: url(mont-rose.png), linear-gradient(var(--neige), var(--neige)); }
+html[data-da=jaune] .catalogue::before { background-image: url(mont-jaune.png), linear-gradient(var(--neige), var(--neige)); }
+html[data-da=bleu] .catalogue::before { background-image: url(mont-bleu.png), linear-gradient(var(--neige), var(--neige)); }
+.catalogue:has(+ .partis:not([hidden])) { padding-bottom: 46px; }
+.partis { background: var(--neige); color: var(--sur-neige); padding-top: clamp(48px, 6vw, 90px); --ink: var(--sur-neige); --text: var(--sur-neige); --muted: var(--sur-neige); --encre: var(--sur-neige); }
+
+/* Photos : entières, avec l'encre décalée derrière */
+.bonnet-photo { background: none !important; overflow: visible; }
+.bonnet-photo img { mix-blend-mode: normal; }
+.bonnet-photo img.portee, .produit-photo img, .avis-photo img { box-shadow: -10px 9px 0 var(--decal); }
+.bonnet-photo img.portee { width: auto; height: auto; max-width: 100%; max-height: 100%; margin: 0 auto; box-shadow: -8px 7px 0 var(--decal); }
+.produit-photo img + img { margin-top: 26px; }
+.pastille { background: var(--decal); color: var(--sur-decal); border-radius: 0; }
+
+.avis, .avis-photo { border-radius: 0; } .avis-photo { background: var(--clair) !important; box-shadow: none; }
+.bouton { border-radius: 0; font-size: 1rem; }
+.bouton-vendu { background: transparent; color: var(--encre); box-shadow: inset 0 0 0 3px var(--encre); }
+
+/* Journal : chaque article devient une petite affiche */
+.carte-article { background: var(--carte); --ink: var(--carte-t); --text: var(--carte-t); --foret: var(--carte-t); color: var(--carte-t); }
+.liste-articles li:nth-child(4n+2) .carte-article, .liste-articles li:nth-child(4n+3) .carte-article { background: var(--carte2); --ink: var(--carte2-t); --text: var(--carte2-c); --foret: var(--carte2-c); color: var(--carte2-c); }
+.carte-article h2 { gap: 9px; margin-bottom: 22px; }
+@media (hover: hover) and (pointer: fine) { .carte-article:hover { background: var(--clair); } .liste-articles li:nth-child(4n+2) .carte-article:hover, .liste-articles li:nth-child(4n+3) .carte-article:hover { background: var(--carte2); } .carte-article:hover { transform: translate(5px, -5px); } }
+.bloc a:not(.bouton), .prose a { color: var(--encre); }
+.suite { background: var(--carte); --ink: var(--carte-t); --text: var(--carte-t); --accent: var(--carte-t); --accent-ink: var(--carte); color: var(--carte-t); } .suite li a { color: var(--carte-t); }
+
+.jeu-terrain { background: var(--clair); border: 0; } .jeu-ecran { background: var(--clair); color: var(--bas); } .jeu-ecran .bouton { background: var(--bas); color: var(--clair); }
+.perso-zones button, .perso-form input, .perso-popup { border: 0; border-radius: 0; background: var(--clair); color: var(--bas); } .perso-zones button[aria-pressed="true"] { background: var(--encre); color: var(--fond); }
+.tissu, .tissu img { border-radius: 0; }
+
+.pied { background: var(--bas); }
+html[data-da] body:not(:has(.partis)) .pied::before { content: ""; display: block; }
+body:not(:has(.partis)) .pied { background: var(--neige); color: var(--sur-neige); } body:not(:has(.partis)) .pied-marque { color: var(--sur-neige); } body:not(:has(.partis)) .pied-nav a { color: var(--sur-neige); }
+.pied-texte, .pied-nav a { opacity: 1; }
+
+@media (max-width: 640px) {
+  .intro:has(+ .catalogue) .chapo { margin-top: 12px; font-size: .9375rem; letter-spacing: -.03em; }
+  html[data-da] .catalogue::before { height: 448px; background-size: 1500px 378px, 100% 72px; }
+  .s-bonnet img { filter: drop-shadow(-4px -2px 0 var(--decal)); }
+  .bonnet-photo img.portee, .partis .bonnet-photo img.portee { box-shadow: -5px 5px 0 var(--c, var(--decal)) !important; }
+  .bouton { font-size: .9375rem; }
+}
+
+html[data-da=rose] .fleur { content: url(fleur-rose.svg); } html[data-da=jaune] .fleur { content: url(fleur-jaune.svg); } html[data-da=bleu] .fleur { content: url(fleur-bleu.svg); }
+.page .chapo, .perso .chapo { margin-top: 26px; }
+html[data-da]:has(.article) .pied { background: var(--bas); color: var(--sur-bas); } html[data-da]:has(.article) .pied-marque, html[data-da]:has(.article) .pied-nav a { color: var(--sur-bas); }
+
+/* ------------------------------------------------ Animations : la page s'imprime */
+html { --sortie: cubic-bezier(0.23, 1, 0.32, 1); --traverse: cubic-bezier(0.77, 0, 0.175, 1); }
+@media (prefers-reduced-motion: no-preference) {
+  /* 1. Les titres montent comme une encre qu'on presse, ligne après ligne */
+  .mot { transform-origin: 50% 100%; }
+  .anime .mot { transform: scaleY(.05); opacity: 0; }
+  .anime .vu .mot { transform: none; opacity: 1; transition: transform 700ms var(--sortie) var(--ligne, 0ms), opacity 120ms linear var(--ligne, 0ms); }
+  .intro h1, .partis h2, .article h1, .produit-texte h1 { transform-origin: 50% 0; }
+
+  /* 2. Ouverture : fleur et bonnets attendent d'être prêts, puis jaillissent (voir da.js) */
+  html[data-da] .fleur.surgit { content: url(fleur-glace.svg); }
+  .anime:not(.eclos) .s-bonnet, .anime:not(.eclos) .fleur { visibility: hidden; }
+
+  /* 3. La fleur s'agite quand on tient un bonnet : deux poses, comme deux passages d'encre */
+  .scene:has(.s-bonnet.prise) .fleur:not(.visee) { animation: reclame 420ms steps(1, end) infinite; }
+  @keyframes reclame { 0% { transform: rotate(-4deg); } 50% { transform: rotate(4deg) translateY(-4px); } }
+
+  /* 4. Le contour des photos et des cartes s'écarte au survol */
+  .carte-article, .bonnet-photo img.portee, .produit-photo img { transition: transform 200ms var(--sortie), box-shadow 200ms var(--sortie), background-color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) {
+    .bonnet:hover .bonnet-photo img.portee { transform: translate(6px, -6px) !important; box-shadow: -16px 15px 0 var(--c, var(--decal)) !important; }
+    .carte-article:hover { box-shadow: -9px 9px 0 var(--decal); } .liste-articles li:nth-child(4n+2) .carte-article:hover, .liste-articles li:nth-child(4n+3) .carte-article:hover { box-shadow: -9px 9px 0 var(--g1); }
+  }
+  /* 5. Boutons : l'encre remplit de gauche à droite */
+  a.bouton { background: linear-gradient(var(--accent-hover), var(--accent-hover)) 0 0 / 0% 100% no-repeat var(--accent); transition: background-size 220ms var(--sortie), color 160ms ease, transform 160ms var(--sortie); }
+  @media (hover: hover) and (pointer: fine) { a.bouton:hover { background: linear-gradient(var(--accent-hover), var(--accent-hover)) 0 0 / 100% 100% no-repeat var(--accent) !important; color: var(--sur-survol); } }
+
+  /* 6. Le grain vibre très légèrement, comme un vieux film */
+  body::after { inset: -120px; animation: grain 900ms steps(1, end) infinite; }
+  @keyframes grain { 0% { transform: translate(0, 0); } 25% { transform: translate(-60px, 40px); } 50% { transform: translate(50px, -70px); } 75% { transform: translate(-30px, -50px); } }
+
+  /* 7. D'une page à l'autre : la nouvelle arrive en points qui grossissent */
+  @view-transition { navigation: auto; }
+  @property --pt { syntax: "<length>"; inherits: true; initial-value: 0px; }
+  ::view-transition-old(root) { animation: none; }
+  ::view-transition-new(root) { animation: trame 460ms cubic-bezier(0.77, 0, 0.175, 1) both; -webkit-mask: radial-gradient(circle, #000 var(--pt), transparent calc(var(--pt) + 1px)) 0 0 / 34px 34px; mask: radial-gradient(circle, #000 var(--pt), transparent calc(var(--pt) + 1px)) 0 0 / 34px 34px; }
+  @keyframes trame { from { --pt: 0px; } to { --pt: 25px; } }
+}
+/* La raclette : la photo naturelle est recouverte par sa version imprimée */
+.avant { position: absolute; z-index: 1; pointer-events: none; max-width: none !important; margin: 0 !important; box-shadow: none !important; opacity: 1 !important; border-radius: 0; }
+.raclette { position: absolute; z-index: 2; width: 12px; background: var(--decal); pointer-events: none; }
+.qui-photo { position: relative; } .pastille { z-index: 3; }
+.goutte { position: absolute; z-index: 1; border-radius: 50%; pointer-events: none; }
+html[data-da] .partis .bonnet-photo img.portee { box-shadow: -8px 7px 0 var(--c, var(--decal)); }
+html[data-da] .produit-photo img { box-shadow: -10px 9px 0 var(--c, var(--decal)); }
