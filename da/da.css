@@ -141,3 +141,57 @@ html { --sortie: cubic-bezier(0.23, 1, 0.32, 1); --traverse: cubic-bezier(0.77, 
 .goutte { position: absolute; z-index: 1; border-radius: 50%; pointer-events: none; }
 html[data-da] .partis .bonnet-photo img.portee { box-shadow: -8px 7px 0 var(--c, var(--decal)); }
 html[data-da] .produit-photo img { box-shadow: -10px 9px 0 var(--c, var(--decal)); }
+
+/* ------------------------------------------------ Téléphone : corrections du 30/12/2026 (à garder en dernier) */
+@media (max-width: 640px) {
+  /* Encre plus foncée sur le rose : les petits textes se lisent mieux */
+  html[data-da=rose]:not(:has(.article)) { --encre: #161D7A; }
+
+  /* En-tête : logo à gauche, langues à droite, liens assez hauts pour le doigt */
+  .barre { padding: 14px var(--marge) 0; row-gap: 0; }
+  .marque { justify-self: start; }
+  .langues { grid-row: 1; justify-self: end; font-size: .875rem; }
+  .langues a { padding: 11px 8px; }
+  .langues a:last-child { margin-right: -8px; }
+  .nav { grid-column: 1 / -1; justify-self: stretch; justify-content: space-between; flex-wrap: nowrap; gap: 8px; font-size: clamp(.75rem, 3.7vw, .9375rem); }
+  .nav a, .lien-boutique { padding: 11px 0; white-space: nowrap; }
+  .lien-boutique { grid-row: 3; font-size: clamp(.8125rem, 3.7vw, .9375rem); }
+  .pied-nav { gap: 0 24px; } .pied-nav a { padding: 10px 0; }
+  .fil a { display: inline-block; padding: 11px 0; }
+
+  /* Enquête : les quatre bonnets tiennent dans l'écran */
+  .avis { padding: 18px 16px; } .avis-question { margin-bottom: 12px; } .avis-photo { aspect-ratio: 1; } .avis-option { gap: 5px; } .avis-nom { min-height: 2.7em; }
+
+  /* Accueil : le message a sa place à lui, au-dessus des bonnets */
+  .scene:has(.vide:not([hidden])) { margin-top: 84px; }
+  .scene .vide { top: -72px; left: 0; right: 0; }
+  .vide-titre { color: var(--encre); font-size: 1.125rem; line-height: 1.35; margin: 0 0 2px; letter-spacing: -.03em; }
+  .vide p:not(.vide-titre) { margin: 0; font-size: .9375rem; letter-spacing: -.03em; }
+
+  /* Bonnets partis : plus de trou sous les photos carrées */
+  .bonnet { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; } .bonnet .bonnet-photo { align-self: end; }
+  .bonnet-photo:has(.portee) { aspect-ratio: auto; }
+  .bonnet-photo img.portee { width: 100%; height: auto; max-height: none; }
+
+  /* Fiche : le nom et le bouton d'abord, les photos ensuite */
+  .produit-texte { order: -1; }
+  .produit-texte .bouton { max-width: none; }
+
+  /* Photo de Joon et Paco : entière */
+  .qui-photo img { aspect-ratio: auto; object-fit: fill; }
+
+  /* Personnaliser : deux bandes de tissus à faire glisser, le bonnet reste à l'écran */
+  .atelier { gap: 8px; } .perso .intro { padding-top: 14px; } .perso .chapo { margin-top: 14px; }
+  .perso-bonnet canvas { width: 76%; margin: 0 auto; } .perso-tourner { margin-top: 4px; }
+  .tissus { flex-wrap: nowrap; justify-content: flex-start; gap: 12px; margin: 0 calc(-1 * var(--marge)); padding: 8px var(--marge) 10px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+  .tissus::-webkit-scrollbar { display: none; }
+  .tissus li { flex: none; width: 72px; height: 72px; }
+  .tissu { width: 72px; height: 72px; touch-action: pan-x; animation: none; }
+  .tissu.prise { position: fixed; z-index: 20; }
+  .perso-zones button { min-height: 44px; }
+  .perso-tourner input { height: 44px; }
+  .perso-form input, .perso-fin textarea { font-size: 1rem; }
+}
+/* On peut faire défiler la page en touchant le jeu tant que la partie n'a pas commencé */
+.jeu-terrain:has(.jeu-ecran:not([hidden])) { touch-action: auto; }
+.jeu .bouton { border: 0; }
